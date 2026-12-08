@@ -1,0 +1,22 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "TACZ Aim & Shoot Bedrock",
+    "description": "TACZ-inspired aim, shoot, inspect and interaction mechanics for Bedrock, with crouch aiming.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 2, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "uuid-placeholder",
+      "version": "1.2.0",
+      "entry": "scripts/main.js",
+      "dependencies": [
+        { "module_name": "@minecraft/server", "version": "2.9.0" }
+      ]
+    }
+  ]
+}
